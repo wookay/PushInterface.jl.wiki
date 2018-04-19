@@ -1,3 +1,2 @@
-
-Poster session.
-- juliacon2016-swifterjl
+ - Plots.jl
+ - Flux.jl
