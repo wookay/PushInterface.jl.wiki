@@ -1,5 +1,5 @@
 * [ ] Flux.jl
-   - LSTM
+   - [ ] LSTM
 
 * [ ] Bukdu
    - [x] websockets
