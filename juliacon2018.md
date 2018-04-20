@@ -1,9 +1,9 @@
-[ ] Flux.jl
+* [ ] Flux.jl
    - LSTM
 
-[ ] Bukdu
+* [ ] Bukdu
    - [x] websockets
    - [ ]css 3d perspective
 
-[x] Octo
+* [x] Octo
    - [x] Repo.insert!
