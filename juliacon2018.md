@@ -3,7 +3,7 @@
 
 * [ ] Bukdu
    - [x] websockets
-   - [ ] css 3d perspective
+   - [ ] knobs - css 3d perspective
 
 * [x] Octo
-   - [x] Repo.insert!
+   - [x] pads - Repo.insert!
