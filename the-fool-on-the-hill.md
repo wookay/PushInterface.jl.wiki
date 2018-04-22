@@ -1,5 +1,6 @@
 http://deramp.com/downloads/altair/software/papertape_cassette/Music/AM%20Radio/Music%20Article.pdf
 
+```
 PROGRAM TO MAKE AN ALTAIR 8800 PLAY MUSIC
 000 LXI H 041
 001 b2 xxx - ADDRESS OF FIRST
@@ -199,3 +200,4 @@ make a lot of difference in the sound you will get.
 With a little experimentation, you can make all kinds of interesting sounds. ie;sirens,
 ray-guns, etc.
 Steven Dompier 
+```
