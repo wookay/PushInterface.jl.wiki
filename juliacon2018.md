@@ -1,5 +1,5 @@
 * [ ] DifferentialEquations.jl
-
+   - [ ] DiffEqPhysics.jl
 
 * [ ] Flux.jl
    - [ ] LSTM
